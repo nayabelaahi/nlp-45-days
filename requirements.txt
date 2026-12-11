@@ -1,0 +1,15 @@
+jupyter
+numpy
+pandas
+matplotlib
+scikit-learn
+nltk
+spacy
+transformers
+datasets
+torch
+sentence-transformers
+streamlit
+fastapi
+uvicorn
+pytest
