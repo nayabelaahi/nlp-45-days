@@ -32,3 +32,6 @@ images.png
 *.safetensors
 # *.csv
 *.parquet
+
+# Raw datasets
+data/raw/
